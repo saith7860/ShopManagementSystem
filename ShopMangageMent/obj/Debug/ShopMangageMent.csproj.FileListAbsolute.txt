@@ -1,8 +1,0 @@
-F:\Semseter2\OOPS LAB\ShopMangageMent\ShopMangageMent\obj\Debug\ShopMangageMent.csproj.AssemblyReference.cache
-F:\Semseter2\OOPS LAB\ShopMangageMent\ShopMangageMent\obj\Debug\ShopMangageMent.csproj.CoreCompileInputs.cache
-F:\Semseter2\OOPS LAB\ShopMangageMent\ShopMangageMent\bin\Debug\ShopMangageMent.exe.config
-F:\Semseter2\OOPS LAB\ShopMangageMent\ShopMangageMent\bin\Debug\ShopMangageMent.exe
-F:\Semseter2\OOPS LAB\ShopMangageMent\ShopMangageMent\bin\Debug\ShopMangageMent.pdb
-F:\Semseter2\OOPS LAB\ShopMangageMent\ShopMangageMent\obj\Debug\ShopMangageMent.exe
-F:\Semseter2\OOPS LAB\ShopMangageMent\ShopMangageMent\obj\Debug\ShopMangageMent.pdb
-F:\Semseter2\OOPS LAB\ShopMangageMent\ShopMangageMent\obj\Debug\ShopMangageMent.exe.config
