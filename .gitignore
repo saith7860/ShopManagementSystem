@@ -1,0 +1,9 @@
+# Ignore Visual Studio temporary files, build results, and cache folders
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.pdb
+*.log
+*.tmp
