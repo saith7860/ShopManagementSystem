@@ -15,7 +15,8 @@ namespace ShopMangageMent.Customer
         //INSERT DATA INTO CUSTOMER TABLE
         public bool Create(CustomerModel customer)
         {
-            using (SqlConnection conn = new SqlConnection(conncetion)) {
+            using (SqlConnection conn = new SqlConnection(conncetion))
+            {
                 conn.Open();
                 string query = "Insert into Customer(Name,Age,Address,PhoneNumber)" +
                         "Values(@Name,@Age,@Address,@PhoneNumber)";
@@ -29,13 +30,35 @@ namespace ShopMangageMent.Customer
                 {
                     return true;
                 }
-                else { 
-                return false;
+                else
+                {
+                    return false;
                 }
 
 
             }
         }
-        
+        //DELETE A ROW FROM CUSTOMER TABLE BASED ON ID
+        public bool Delete(int id)
+        {
+            using (SqlConnection conn = new SqlConnection(conncetion))
+            {
+                conn.Open();
+                string query = "Delete from Customer where customerId=@Id";
+                SqlCommand cmd=new SqlCommand(query, conn);
+                cmd.Parameters.AddWithValue("@Id", id);
+                int rowsAffected = cmd.ExecuteNonQuery();
+                if (rowsAffected > 0)
+                {
+                    return true;
+                }
+                else
+                {
+                    return false;
+                }
+            }
+
+        }
+
     }
 }
